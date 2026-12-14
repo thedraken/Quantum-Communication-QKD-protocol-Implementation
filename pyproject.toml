@@ -1,0 +1,29 @@
+[project]
+name = "bb84"
+version = "0.1.0"
+description = "A Python simulation of the BB84 quantum key distribution protocol"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "qiskit>=1.2",
+    "qiskit-aer>=0.15",
+    "matplotlib>=3.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ipykernel>=6.29",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bb84"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
